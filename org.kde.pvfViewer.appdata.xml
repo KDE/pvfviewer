@@ -42,6 +42,7 @@
   <name xml:lang="sv">pvfViewer</name>
   <name xml:lang="tr">pvf Görüntüleyicisi</name>
   <name xml:lang="uk">pvfViewer</name>
+  <name xml:lang="uz">pvfViewer</name>
   <name xml:lang="zh-TW">PVF 檢視器</name>
   <summary>A PC Stitch Pattern Viewer File viewer</summary>
   <summary xml:lang="ar">عارض أنماط الغرز بالحاسوب الشخصي</summary>
@@ -79,6 +80,7 @@
   <summary xml:lang="sv">Ett visningsprogram av PC Stitch mönsterfiler.</summary>
   <summary xml:lang="tr">Bir PC Dikiş Deseni Görüntüleyicisi</summary>
   <summary xml:lang="uk">Програма для перегляду візерунків вишивки PV для ПК</summary>
+  <summary xml:lang="uz">PC Stitch Pattern Viewer fayllarini köruvçi</summary>
   <summary xml:lang="zh-TW">PC Stitch 圖稿 (PVF) 檔案檢視器</summary>
   <description>
     <p>pvfViewer is a program to view and print PC Stitch Pattern Viewer files having a .pvf extension.</p>
@@ -117,6 +119,7 @@
     <p xml:lang="sv">pvfViewer är ett program för att visa och skriva ut PC Stitch mönstervisningsfiler med filändelsen .pvf.</p>
     <p xml:lang="tr">pvf Görüntüleyicisi, PC Dikiş Deseni Görüntüleyici dosyalarını görüntülemek ve yazdırmak için bir programdır.</p>
     <p xml:lang="uk">pvfViewer — програма для перегляду і друку файлів PC Stitch Pattern Viewer, які мають суфікс назви .pvf.</p>
+    <p xml:lang="uz">pvfViewer — .pvf kengaytmali PC Stitch Pattern Viewer fayllarini köriş va çap etiş uçun dastur.</p>
     <p xml:lang="zh-TW">《PVF 檢視器》是用來檢視或列印 PC Stitch 的「圖稿檢視器」 .pvf 檔案的應用程式</p>
     <p>Features:</p>
     <p xml:lang="ar">الميزات:</p>
@@ -155,6 +158,7 @@
     <p xml:lang="tr">Özellikler:</p>
     <p xml:lang="ug">ئىقتىدار:</p>
     <p xml:lang="uk">Можливості:</p>
+    <p xml:lang="uz">Xususiyatlari:</p>
     <p xml:lang="zh-TW">功能：</p>
     <ul>
       <li>Viewing of pattern file thumbnail</li>
@@ -194,6 +198,7 @@
       <li xml:lang="tr">Desen dosyası küçük görselini görüntüleme</li>
       <li xml:lang="ug">ئەندىزە ھۆججەت كىچىك سۈرىتىنى كۆرسىتىدۇ</li>
       <li xml:lang="uk">Перегляд мініатюр файлів візерунків</li>
+      <li xml:lang="uz">Naqş fayli eskizini köriş</li>
       <li xml:lang="zh-TW">檢視圖稿檔案縮圖</li>
       <li>Preview of pattern file pages</li>
       <li xml:lang="ar">معاينة صفحات ملفات الأنماط</li>
@@ -231,6 +236,7 @@
       <li xml:lang="sv">Förhandsgranskning av sidor i mönsterfil</li>
       <li xml:lang="tr">Desen dosyası sayfalarının ön izlemesi</li>
       <li xml:lang="uk">Попередній перегляд сторінок файлів візерунків</li>
+      <li xml:lang="uz">Naqş fayli sahifalarini oldindan köriş</li>
       <li xml:lang="zh-TW">預覽圖稿檔案頁面</li>
       <li>Printing of pattern file pages</li>
       <li xml:lang="ar">طباعة صفحات ملفات الأنماط</li>
@@ -268,6 +274,7 @@
       <li xml:lang="sv">Utskrift av sidor i mönsterfil</li>
       <li xml:lang="tr">Desen dosyası sayfalarının yazdırılması</li>
       <li xml:lang="uk">Друк сторінок файлів візерунків</li>
+      <li xml:lang="uz">Naqş fayli sahifalarini çap etiş</li>
       <li xml:lang="zh-TW">列印圖稿檔案頁面</li>
     </ul>
   </description>
