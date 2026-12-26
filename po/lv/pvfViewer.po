@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the pvfviewer package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: pvfviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2024-11-20 13:46+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -26,7 +27,7 @@ msgstr "pvfViewer"
 #: src/Main.cpp:32
 #, kde-format
 msgid "A PC Stitch pvf pattern viewer."
-msgstr "„PC Stitch“ „pvf“ formāta piegriežņu skatītājs."
+msgstr "„PC Stitch“ „pvf“ izšuvumu shēmu skatītājs."
 
 #: src/Main.cpp:34
 #, kde-format
@@ -53,7 +54,7 @@ msgstr "toms.trasuns@posteo.net"
 #: src/MainWindow.cpp:43
 #, kde-format
 msgid "Export PDF..."
-msgstr "Eksportēt PDF..."
+msgstr "Eksportēt PDF…"
 
 #: src/MainWindow.cpp:62
 #, kde-format
@@ -68,7 +69,7 @@ msgstr "„Pattern Viewer“ datne (*.pvf)"
 #: src/MainWindow.cpp:98
 #, kde-format
 msgid "Export As..."
-msgstr "Eksportēt kā..."
+msgstr "Eksportēt kā…"
 
 #: src/MainWindow.cpp:99
 #, kde-format
@@ -83,7 +84,7 @@ msgstr "Neizdevās atvērt avota datni."
 #: src/ViewerTab.cpp:98
 #, kde-format
 msgid "Not a PC Stitch Pattern Viewer file."
-msgstr "Šis nav „PC Stitch Pattern Viewer“ datne."
+msgstr "Šī nav „PC Stitch Pattern Viewer“ datne."
 
 #: src/ViewerTab.cpp:131
 #, kde-format
