@@ -69,7 +69,7 @@
   <summary xml:lang="ka">PC-ით ქარგვის ნიმუშის ფაილის გამხსნელი</summary>
   <summary xml:lang="ko">PC Stitch 패턴 뷰어</summary>
   <summary xml:lang="lt">Kompiuterinio siuvinėjimo rašto žiūryklės failo žiūryklė</summary>
-  <summary xml:lang="lv">PC Stitch piegriežņu datņu skatītājs</summary>
+  <summary xml:lang="lv">„PC Stitch Pattern Viewer“ datņu skatītājs</summary>
   <summary xml:lang="nl">Een PC Stitch Pattern Viewer bestandsviewer</summary>
   <summary xml:lang="nn">Visar for PC Stitch-mønstervisarfiler</summary>
   <summary xml:lang="pl">Przeglądarka wzorców dzierganych PC</summary>
@@ -109,7 +109,7 @@
     <p xml:lang="ka">pvfViewer წარმოადგენს პროგრამას, რომელიც საშუალებას გაძლევთ PC-ით ქარგვის ნიმუშების ფაილების გახსნათ.</p>
     <p xml:lang="ko">pvfViewer는 .pvf 확장자로 된 PC Stitch 패턴 뷰어 파일을 보고 인쇄하는 프로그램입니다.</p>
     <p xml:lang="lt">pvfViewer yra programa, skirta peržiūrėti ir spausdinti kompiuterinius siuvinėjimo rašto žiūryklės failus, turinčius .pvf prievardį.</p>
-    <p xml:lang="lv">„pvfViever“ ir programma „PC Stitch Pattern Viewer“ datņu ar „.pvf“ paplašinājumu skatīšanai un drukāšanai</p>
+    <p xml:lang="lv">„pvfViewer“ ir programma „PC Stitch Pattern Viewer“ datņu ar „.pvf“ paplašinājumu skatīšanai un drukāšanai.</p>
     <p xml:lang="nl">pvfViewer is een programma om PC Stitch Pattern Viewer bestanden met een .pvf extensie te bekijken en af te drukken.</p>
     <p xml:lang="nn">Program for å visa og skriva ut PC Stitch-mønsterfiler med .pvf-etternamn.</p>
     <p xml:lang="pl">pvfViewer jest programem do oglądania i drukowania plików przeglądarki wzorców dzierganych PC, które mają rozszerzenie .pvf.</p>
@@ -189,7 +189,7 @@
       <li xml:lang="ka">ნიმუშის ფაილის მინიატურა</li>
       <li xml:lang="ko">패턴 파일 섬네일 표시</li>
       <li xml:lang="lt">Rašto failo miniatiūros peržiūra</li>
-      <li xml:lang="lv">Apskatīt piegrieztnes datnes sīktēlu</li>
+      <li xml:lang="lv">Shēmas datnes sīktēla skatīšana</li>
       <li xml:lang="nl">Een miniatuur van een patroonbestand bekijken</li>
       <li xml:lang="nn">Miniatyrbilet­vising av mønsterfila</li>
       <li xml:lang="pl">Oglądanie miniatury pliku wzorca</li>
@@ -229,7 +229,7 @@
       <li xml:lang="ka">ნიმუშის ფაილის გვერდების გადახედვა</li>
       <li xml:lang="ko">패턴 파일 쪽 표시</li>
       <li xml:lang="lt">Rašto failo puslapių peržiūra</li>
-      <li xml:lang="lv">Priekšskatīt piegrieztnes datnes lapas</li>
+      <li xml:lang="lv">Shēmas datnes lapu priekšskatījums</li>
       <li xml:lang="nl">Voorbeeld van pagina's van patroonbestand</li>
       <li xml:lang="nn">Førehandsvising av sider i mønsterfila</li>
       <li xml:lang="pl">Podgląd stron pliku wzorca</li>
@@ -268,7 +268,7 @@
       <li xml:lang="ka">ნიმუშის ფაილების გვერდების დაბეჭდვა</li>
       <li xml:lang="ko">패턴 파일 쪽 인쇄</li>
       <li xml:lang="lt">Rašto failų puslapių spausdinimas</li>
-      <li xml:lang="lv">Drukāt piegrieztnes datnes lapas</li>
+      <li xml:lang="lv">Shēmas datnes lapu drukāšana</li>
       <li xml:lang="nl">Afdrukken van pagina's van patroonbestand</li>
       <li xml:lang="nn">Utskrift av sider i mønsterfila</li>
       <li xml:lang="pl">Drukowanie stron pliku wzorca</li>
